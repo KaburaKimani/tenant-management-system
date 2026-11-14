@@ -6,7 +6,7 @@ An Android app for landlords to record tenants, see total rent, and call tenants
 Download the latest APK from the [Releases](https://github.com/KaburaKimani/tenant-management-system/releases) page.
 
 - v1.0: first release
-- v1.1: updated UI colours (add this line only if you published v1.1)
+- v1.1: updated UI colours.
 
 ## How to install
 1. Open the Releases link on your Android phone and tap `app-release.apk` under **Assets**.
